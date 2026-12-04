@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>MY PERSONAL SPACE</h1>
+        <p>Welcome Back! 👋</p>
+
+        <div class="dashboard">
+            <div class="card">
+                <h2>My Projects</h2>
+                <p>Manage your projects</p>
+            </div>
+
+            <div class="card">
+                <h2>My Notes</h2>
+                <p>Save your important notes</p>
+            </div>
+
+            <div class="card">
+                <h2>My Goals</h2>
+                <p>Track your goals</p>
+            </div>
+
+            <div class="card">
+                <h2>AI Assistant</h2>
+                <p>Your personal assistant</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
